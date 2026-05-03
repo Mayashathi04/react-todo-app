@@ -1,0 +1,90 @@
+.container {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  font-family: 'Inter', sans-serif;
+  color: #333;
+}
+
+h1 { text-align: center; color: #2d3436; }
+
+.input-form { display: flex; gap: 10px; margin-bottom: 20px; }
+
+.main-input {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #dfe6e9;
+  border-radius: 8px;
+  outline: none;
+}
+
+.main-input:focus { border-color: #0984e3; }
+
+.add-btn {
+  padding: 10px 20px;
+  background: #00b894;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.filter-shelf { display: flex; gap: 8px; margin-bottom: 20px; }
+
+/* The default state of the buttons */
+.filter-btn {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #dfe6e9;
+  background: #f1f2f6; /* Light gray for inactive */
+  color: #636e72;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect when touching/mousing over */
+.filter-btn:hover {
+  background: #e2e2e2;
+}
+
+/* The "Active" state - when the button is selected */
+.filter-btn.active {
+  background: #0984e3; /* Bright blue when active */
+  color: white;
+  border-color: #0984e3;
+  font-weight: bold;
+}
+
+.todo-list { list-style: none; padding: 0; }
+
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  border-bottom: 1px solid #f1f2f6;
+}
+
+.todo-text { cursor: pointer; transition: 0.2s; }
+.todo-text.done { text-decoration: line-through; color: #b2bec3; }
+
+.actions button {
+  margin-left: 5px;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.edit-btn { background: #fab1a0; }
+.del-btn { background: #ff7675; color: white; }
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .container { margin: 10px; width: auto; }
+}
